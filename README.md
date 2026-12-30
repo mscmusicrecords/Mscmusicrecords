@@ -10,6 +10,24 @@ Maykon Campos também assina trabalhos como MC Icekon. Seu repertório passa pel
 
 [Site oficial](https://maykoncamposofficial75568.github.io/https-maykoncampos.com/) · [Spotify](https://open.spotify.com/artist/5kgME4Pd4AZIMaGjzjVM4C) · [YouTube](https://www.youtube.com/channel/UCNJBUO3ydldrlA_n3gZC4Yw) · [Instagram](https://www.instagram.com/maykoncampos_oficial/) · [Canal do WhatsApp](https://whatsapp.com/channel/0029VbDh1qKGZNCnFiCOwd2C)
 
+## Redes oficiais da MSC Music Records
+
+- [Facebook — Mscmusicentreterimentrecords](https://www.facebook.com/share/1JrZPGPjYs/?mibextid=wwXIfr)
+- [Central de redes — Mscmusicentreterimentrecords](https://link.me/22_records)
+- [GRUP MUSIC RECORDS — central de divulgação](https://link.me/grupmusicrecords)
+- [Mscmusicgrup — curadoria musical no Spotify](https://open.spotify.com/user/3133wgj5b5tanpxc4ivltvsl32eq)
+- [MSC Music Records — negócios criativos](https://msc-music-negocios.giddycivet8.chatgpt.site/)
+
+### Inscrição de artistas e parcerias
+
+A MSC Music Records recebe inscrições gratuitas de artistas, compositores, produtores e projetos interessados em parcerias musicais. O envio é uma manifestação de interesse, sujeito à avaliação da equipe, e não garante contrato ou aprovação.
+
+**[Preencher o formulário oficial de inscrição](https://docs.google.com/forms/d/e/1FAIpQLSesX59m8VbSBeGL5YRxjtDEOt7MikQEN-CMKF0IutNyOvOQmQ/viewform?usp=publish-editor)**
+
+### Redes do artista fundador — Maykon Campos / MC Icekon
+
+[Instagram](https://www.instagram.com/maykoncampos_oficial/) · [YouTube](https://youtube.com/@maykoncamposoficial) · [Spotify](https://open.spotify.com/artist/5kgME4Pd4AZIMaGjzjVM4C) · [Canal do WhatsApp](https://whatsapp.com/channel/0029VbDh1qKGZNCnFiCOwd2C) · [Threads](https://threads.com/@maykoncampos_oficial) · [Bluesky](https://bsky.app/profile/maykoncampos13.bsky.social) · [Todos os links](https://linktr.ee/maykoncampos13)
+
 ## Acervo oficial
 
 Este repositório reúne todos os conteúdos oficiais de Maykon Campos e da MSC Music Records. Aqui você encontrará lançamentos musicais, singles, EPs, álbuns, videoclipes, capas, artes promocionais, tracklists, letras, releases, links de pré-save, materiais de divulgação, calendário de lançamentos, informações sobre shows, projetos especiais e outros conteúdos relacionados à carreira artística.
