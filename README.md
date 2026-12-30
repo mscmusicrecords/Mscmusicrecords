@@ -12,7 +12,8 @@ Maykon Campos também assina trabalhos como MC Icekon. Seu repertório passa pel
 
 ## Redes oficiais da MSC Music Records
 
-- [Facebook — Mscmusicentreterimentrecords](https://www.facebook.com/share/1JrZPGPjYs/?mibextid=wwXIfr)
+- [Facebook — Mscmusicentreterimentrecords](https://www.facebook.com/people/Mscmusicentreterimentrecords/61575322327939/)
+- [YouTube — canal da MSC Music Records](https://www.youtube.com/@MSCMUSICENTRETERIMENTRECORDS)
 - [Central de redes — Mscmusicentreterimentrecords](https://link.me/22_records)
 - [GRUP MUSIC RECORDS — central de divulgação](https://link.me/grupmusicrecords)
 - [Mscmusicgrup — curadoria musical no Spotify](https://open.spotify.com/user/3133wgj5b5tanpxc4ivltvsl32eq)
